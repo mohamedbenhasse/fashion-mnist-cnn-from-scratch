@@ -77,7 +77,7 @@ The best learning rate was 1e-3. A learning rate that was too large caused unsta
 ## Files
 
 - `fashion_mnist_cnn_experiments.ipynb`: full Kaggle notebook with implementation and experiments.
-- `docs/fashion_mnist_cnn_report.pdf`: full project report.
+- `minst cnn reportt.pdf`: full project report.
 
 ## Kaggle Notebook
 
